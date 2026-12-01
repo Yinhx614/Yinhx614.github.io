@@ -23,12 +23,13 @@ My research focuses on electrolyte design and electrode–electrolyte interfaces
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉 Our [FLEX preprint](https://arxiv.org/abs/2611.40689) is now on arXiv, with a public molecule library, [code](https://github.com/AI4QC/FLEX), and an [interactive website](https://flex.qcatlab.com/).
+- *2026.11*: &nbsp;🏆 Presented a poster at **RSC FIRST 2026: AI in Chemistry** in Xiamen (19–21 November) and received a **Poster Prize**.
 - *2026.11*: &nbsp;🎉 I will begin my PhD at **HKUST in Spring 2027** under the supervision of **Prof. Lixue Cheng**!
 - *2026.08.20*: &nbsp;🎉 Our [work on supramolecular electrolyte additives](https://doi.org/10.1039/D6CC04662B) was published in *Chemical Communications*.
 - *2026.05.26*: &nbsp;🎓 Successfully completed my M.S. thesis defense at Sichuan University.
 - *2026.02.19*: &nbsp;🎉 My [first-author work on sodium battery electrolyte additives](https://doi.org/10.1016/j.jechem.2026.02.042) was accepted by *Journal of Energy Chemistry*.
 - *2025.12*: &nbsp;🎉 Our [work on BiF₃-based composite solid electrolytes](https://doi.org/10.1002/smll.202509107) was accepted by *Small*.
-- *2025.11*: &nbsp;🎉 Joined the **AI4PhysSci Lab at HKUST** as a Research Assistant under Prof. Lixue Cheng.
 
 
 # 📝 Publications 
@@ -78,7 +79,25 @@ Ying‑Ying Zhang, Xin‑Rui Xiao, **Hao‑Xiang Yin**, Qing‑Song Liu, Xiu‑L
 </div>
 
 
-## Preprint
+## Preprints
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">FLEX · arXiv</div><a href="images/FLEX.png"><img src='images/FLEX.png' alt="Closed-loop workflow from FLEX Figure 1: molecular-space expansion, LLM screening, blinded expert review, experiments, and feedback" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689)
+
+**Haoxiang Yin**<sup>†</sup>, Liwen Zhang<sup>†</sup>, Gang Wu<sup>&#42;</sup>, Lixue Cheng<sup>&#42;</sup>
+
+<small>† Equal contribution; * Corresponding authors.</small>
+
+*arXiv:2611.40689* (2026)
+
+[arXiv](https://arxiv.org/abs/2611.40689) · [Website](https://flex.qcatlab.com/) · [Code](https://github.com/AI4QC/FLEX)
+
+- Combines five LLMs, expert review blinded to model identity, and experimental feedback through prompt updates without retraining.
+- Identifies two fluorinated cyclic anhydrides as the top-performing additives among those tested, improving lithium reversibility and high-voltage cycling, with further evaluation in pouch cells.
+</div>
+</div>
 
 [ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research](https://arxiv.org/abs/2606.07591)
 
@@ -92,13 +111,15 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 
 # 🔬 Research Experience
 
-### FLEX: LLM-Assisted Discovery of Fluorinated Electrolytes
+### FLEX: Closed-Loop Discovery of Fluorinated Electrolytes
 
-*Lead Researcher · 2025–present · Manuscript in preparation*
+*Co-first Author · 2025–present · arXiv preprint (2026)*
 
-- Developed FLEX to identify fluorinated additives for lithium metal batteries, combining literature mining, molecular-space expansion, quantum-chemical descriptors, and LLM-assisted screening.
-- Expanded 822 literature-derived molecules into a 24,327-molecule library through ten stages of generation and PubChem identity checks; assembled a screening pool of 21,131 generated molecules with density functional theory (DFT) descriptors.
-- Completed screening with five LLMs, incorporating preliminary experimental feedback, commercial availability, and blinded expert review to prioritize candidates for further testing.
+[arXiv](https://arxiv.org/abs/2611.40689) · [Website](https://flex.qcatlab.com/) · [Code](https://github.com/AI4QC/FLEX)
+
+- Co-developed and implemented a closed-loop discovery workflow built on a 24,327-molecule library expanded from 822 literature-derived structures, linking LLM screening, blinded expert review, and experiments.
+- Integrated experimental feedback into screening prompts without retraining. The study identified two fluorinated cyclic anhydrides with the best overall performance among the tested additives in high-voltage lithium-metal cells, followed by pouch-cell evaluation.
+- Co-analyzed experimental and computational results: across the tested additives, Coulombic-efficiency gains tracked Li⁺-coordinated reduction potentials more closely than LUMO energies, suggesting two molecular design routes.
 
 ### Supramolecular Regulation of Lithium Battery Electrolytes
 
@@ -113,7 +134,7 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 *Master’s Research Project, Lead Researcher · 2023–2026 · [Journal of Energy Chemistry](https://doi.org/10.1016/j.jechem.2026.02.042), first author*
 
 - Proposed DMTFOS as a weakly solvated functional additive to improve Na⁺ transport in the bulk electrolyte, through the SEI, and across the electrode–electrolyte interface.
-- Combined DFT and MD with spectroscopy, electrochemical kinetics, and distribution of relaxation times (DRT) analysis to relate Na⁺ solvation, NaF/Na₂O-rich SEI chemistry, and interfacial stability.
+- Combined density functional theory (DFT) and MD with spectroscopy, electrochemical kinetics, and distribution of relaxation times (DRT) analysis to relate Na⁺ solvation, NaF/Na₂O-rich SEI chemistry, and interfacial stability.
 - Demonstrated long-life Na₃V₂(PO₄)₃ full cells paired with Na metal, retaining ~100% capacity after 1000 cycles at 1 C and 81.5% after 2000 cycles at 8 C.
 
 ### Ion Transport and Interfacial Stability in Composite Solid Electrolytes
@@ -145,6 +166,7 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 
 
 # 💬 Talks
+- *2026.11*, Poster presentation at **RSC FIRST 2026: AI in Chemistry**, Xiamen, China (19–21 November) — **Poster Prize**. [Award photo](images/POSTER_RSC_PRIZE.jpg)
 - *2025.11*, Oral presentation at **NCEC 2025 (National Chemical Engineering Conference)**, Shanghai, China – *Weakly Solvated Functional Additive Design for Sodium Battery Electrolytes*. [Photo](images/NCEC2025.png)
 
 
