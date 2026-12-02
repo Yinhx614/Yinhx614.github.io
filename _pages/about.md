@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an incoming PhD student at the Hong Kong University of Science and Technology (HKUST), joining Prof. Lixue Cheng’s AI4PhysSci Lab in Spring 2027. I previously worked in the lab as a Research Assistant.
+I studied applied chemistry at Sichuan University and stayed on for a master’s in chemistry. My graduate research focused on electrolytes for rechargeable batteries. In spring 2027, I’ll begin my PhD at the Hong Kong University of Science and Technology (HKUST), returning to Prof. Lixue Cheng’s AI4PhysSci Lab, where I worked as a research assistant.
 
 My research focuses on electrolyte design and electrode–electrolyte interfaces, combining molecular simulations, high-throughput screening, and machine learning. I am also interested in physics-informed AI for materials discovery.
 
@@ -160,9 +160,21 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 <span class='anchor' id='-educations'></span>
 
 # 📖 Education
-- *Starting Spring 2027*, PhD (incoming), Hong Kong University of Science and Technology. Supervisor: Prof. Lixue Cheng.
-- *Sep. 2023 – Jun. 2026*, M.S. in Chemistry, Sichuan University, State Key Laboratory of Advanced Polymer Materials. GPA: 3.64/4.0; average: 86.6/100.
-- *Sep. 2019 – Jun. 2023*, B.S. in Applied Chemistry, Sichuan University. GPA: 3.48/4.0; average: 84.3/100.
+
+<ul class="education-list">
+  <li>
+    <span class="education-date">Starting Spring 2027</span>
+    <div><strong>PhD (incoming)</strong><br>Hong Kong University of Science and Technology<br>Supervisor: Prof. Lixue Cheng</div>
+  </li>
+  <li>
+    <span class="education-date">Sep 2023 – Jun 2026</span>
+    <div><strong>M.S. in Chemistry</strong><br>Sichuan University<br>State Key Laboratory of Advanced Polymer Materials</div>
+  </li>
+  <li>
+    <span class="education-date">Sep 2019 – Jun 2023</span>
+    <div><strong>B.S. in Applied Chemistry</strong><br>Sichuan University</div>
+  </li>
+</ul>
 
 
 # 💬 Talks
