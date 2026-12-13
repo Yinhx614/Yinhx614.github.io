@@ -23,18 +23,33 @@ My research focuses on electrolyte design and electrode–electrolyte interfaces
 
 
 # 🔥 News
+- *2026.11.30*: &nbsp;🎉 Our [work on solid polymer electrolytes for 4.6 V lithium metal batteries](https://doi.org/10.1002/adfm.79930) was published in *Advanced Functional Materials*.
 - *2026.11*: &nbsp;🎉 Our [FLEX preprint](https://arxiv.org/abs/2611.40689) is now on arXiv, with a public molecule library, [code](https://github.com/AI4QC/FLEX), and an [interactive website](https://flex.qcatlab.com/).
 - *2026.11*: &nbsp;🏆 Presented a poster at **RSC FIRST 2026: AI in Chemistry** in Xiamen (19–21 November) and received a **Poster Prize**.
 - *2026.11*: &nbsp;🎉 I will begin my PhD at **HKUST in Spring 2027** under the supervision of **Prof. Lixue Cheng**!
 - *2026.08.20*: &nbsp;🎉 Our [work on supramolecular electrolyte additives](https://doi.org/10.1039/D6CC04662B) was published in *Chemical Communications*.
 - *2026.05.26*: &nbsp;🎓 Successfully completed my M.S. thesis defense at Sichuan University.
-- *2026.02.19*: &nbsp;🎉 My [first-author work on sodium battery electrolyte additives](https://doi.org/10.1016/j.jechem.2026.02.042) was accepted by *Journal of Energy Chemistry*.
-- *2025.12*: &nbsp;🎉 Our [work on BiF₃-based composite solid electrolytes](https://doi.org/10.1002/smll.202509107) was accepted by *Small*.
 
 
 # 📝 Publications 
 
 ## Journal Articles
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AFM</div><a href="images/AFM.jpg" style="display: block; padding-top: 2em"><img src="images/AFM.jpg" alt="Scheme 1. Hollow SnO₂@TiO₂ nanofibers in a PEO electrolyte and their effects on ion transport and electrode interfaces" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[A Trinity Nanoarchitecture for High-Safety 4.6 V-Class PEO-Based Solid-State Lithium Metal Batteries](https://doi.org/10.1002/adfm.79930)
+
+Ying-Ying Zhang<sup>†</sup>, Canpei Wang<sup>†</sup>, **Hao-Xiang Yin**, Ding Hu, Guo-Rui Zhu<sup>&#42;</sup>, Xiu-Li Wang, Jun Lu<sup>&#42;</sup>, Yu-Zhong Wang, Gang Wu<sup>&#42;</sup>
+
+<small>† Equal contribution; * Corresponding authors.</small>
+
+*Advanced Functional Materials* (2026), e79930 · Published online 30 November 2026
+
+- Hollow SnO₂@TiO₂ nanofibers improved Li⁺ transport and stabilized electrode interfaces in poly(ethylene oxide) (PEO) electrolytes, enabling lithium metal cells to cycle at up to 4.6 V.
+- Performed all theoretical calculations and molecular dynamics (MD) simulations and worked with experimental collaborators to interpret the results.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CC</div><img src='images/CC.png' alt="Thiophanate-methyl regulates lithium solvation through hydrogen bonding and promotes an anion-derived SEI" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -46,7 +61,7 @@ Zhi Wang, **Hao-Xiang Yin**, Guo-Rui Zhu, Gang Wu
 *Chemical Communications* (2026), published online 20 August 2026
 
 - Identified thiophanate-methyl (TM) as a bifunctional additive that regulates Li⁺ solvation through hydrogen bonding with anions and promotes an anion-derived solid electrolyte interphase (SEI).
-- Performed all theoretical calculations and molecular dynamics (MD) simulations and contributed to the analysis and mechanistic discussions, linking molecular interactions to improved lithium metal battery stability.
+- Performed all theoretical calculations and MD simulations and contributed to the analysis and mechanistic discussions, linking molecular interactions to improved lithium metal battery stability.
 </div>
 </div>
 
@@ -73,10 +88,22 @@ Ying‑Ying Zhang, Xin‑Rui Xiao, **Hao‑Xiang Yin**, Qing‑Song Liu, Xiu‑L
 
 *Small* 22 (2026), e09107
 
-- Introduced porous BiF₃ fillers into poly(ethylene oxide) (PEO)-based solid electrolytes to facilitate Li⁺ transport and form a protective interphase containing LiF and lithium–bismuth alloys.
+- Introduced porous BiF₃ fillers into PEO-based solid electrolytes to facilitate Li⁺ transport and form a protective interphase containing LiF and lithium–bismuth alloys.
 - Performed all theoretical calculations and MD simulations to investigate ion binding and Li⁺ diffusion, and contributed to the analysis and mechanistic discussions.
 </div>
 </div>
+
+
+## Conference Papers
+
+[ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research](https://arxiv.org/abs/2606.07591)
+
+Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng Wang, Qi Li, Kun Li, Sheng Xu, Shengdu Chai, Fangchen Yu, Xiangyu Zhao, Zhangrui Zhao, Weijie Ma, Zijie Guo, Koutian Wu, Haoyu Zhou, **Haoxiang Yin**, Lixue Cheng, Chaofan Hu, Haoxuan Li, Lu Mi, et al.
+
+Accepted at the **AAAI Conference on Artificial Intelligence (AAAI 2027)** · [arXiv:2606.07591](https://arxiv.org/abs/2606.07591)
+
+- ResearchClawBench evaluates autonomous research agents on 40 tasks across 10 scientific domains. Each task asks agents to reproduce findings from a paper they cannot see.
+- Helped align the chemistry tasks and evaluation criteria with research practice.
 
 
 ## Preprints
@@ -99,16 +126,6 @@ Ying‑Ying Zhang, Xin‑Rui Xiao, **Hao‑Xiang Yin**, Qing‑Song Liu, Xiu‑L
 </div>
 </div>
 
-[ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research](https://arxiv.org/abs/2606.07591)
-
-Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng Wang, Qi Li, Kun Li, Sheng Xu, Shengdu Chai, Fangchen Yu, Xiangyu Zhao, Zhangrui Zhao, Weijie Ma, Zijie Guo, Haoyu Zhou, **Haoxiang Yin**, Lixue Cheng, Chaofan Hu, Haoxuan Li, Lu Mi, et al.
-
-*arXiv:2606.07591* (2026)
-
-- Introduces ResearchClawBench, a benchmark for evaluating end-to-end autonomous scientific research across 40 tasks from 10 scientific domains using paper-grounded tasks, hidden target papers, and expert-curated multimodal rubrics.
-- Contributed chemistry-domain support to help align benchmark tasks and evaluation considerations with scientific practice.
-
-
 # 🔬 Research Experience
 
 ### FLEX: Closed-Loop Discovery of Fluorinated Electrolytes
@@ -120,6 +137,14 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 - Co-developed and implemented a closed-loop discovery workflow built on a 24,327-molecule library expanded from 822 literature-derived structures, linking LLM screening, blinded expert review, and experiments.
 - Integrated experimental feedback into screening prompts without retraining. The study identified two fluorinated cyclic anhydrides with the best overall performance among the tested additives in high-voltage lithium-metal cells, followed by pouch-cell evaluation.
 - Co-analyzed experimental and computational results: across the tested additives, Coulombic-efficiency gains tracked Li⁺-coordinated reduction potentials more closely than LUMO energies, suggesting two molecular design routes.
+
+### Ion Transport in High-Voltage Solid Polymer Electrolytes
+
+*Theory and Simulation Lead · [Advanced Functional Materials](https://doi.org/10.1002/adfm.79930), 2026*
+
+- Used density functional theory (DFT) to study charge redistribution at the SnO₂/TiO₂ interface and how strongly the nanofibers bind TFSI⁻ anions.
+- MD simulations showed that Li⁺ accumulated near the nanofibers. The calculated Li⁺ diffusion coefficient was about twice that in the unfilled PEO electrolyte.
+- Worked with experimental collaborators to relate these findings to surface potential measurements and spectroscopic evidence of weaker Li⁺–TFSI⁻ pairing.
 
 ### Supramolecular Regulation of Lithium Battery Electrolytes
 
@@ -134,7 +159,7 @@ Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng 
 *Master’s Research Project, Lead Researcher · 2023–2026 · [Journal of Energy Chemistry](https://doi.org/10.1016/j.jechem.2026.02.042), first author*
 
 - Proposed DMTFOS as a weakly solvated functional additive to improve Na⁺ transport in the bulk electrolyte, through the SEI, and across the electrode–electrolyte interface.
-- Combined density functional theory (DFT) and MD with spectroscopy, electrochemical kinetics, and distribution of relaxation times (DRT) analysis to relate Na⁺ solvation, NaF/Na₂O-rich SEI chemistry, and interfacial stability.
+- Combined DFT and MD with spectroscopy, electrochemical kinetics, and distribution of relaxation times (DRT) analysis to relate Na⁺ solvation, NaF/Na₂O-rich SEI chemistry, and interfacial stability.
 - Demonstrated long-life Na₃V₂(PO₄)₃ full cells paired with Na metal, retaining ~100% capacity after 1000 cycles at 1 C and 81.5% after 2000 cycles at 8 C.
 
 ### Ion Transport and Interfacial Stability in Composite Solid Electrolytes
